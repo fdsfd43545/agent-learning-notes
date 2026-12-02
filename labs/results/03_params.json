@@ -1,0 +1,325 @@
+{
+  "note": "thinking 默认开启，temperature 在思考模式下无效；本实验已显式关闭思考",
+  "runs": [
+    {
+      "label": "A / temperature=0.0 / 第1次",
+      "params": {
+        "temperature": 0.0
+      },
+      "text": "1. 一注\n2. 滤时光\n3. 手冲之间\n4. 慢滴\n5. 单向萃取",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 26,
+        "total_tokens": 56,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 30,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 3.6e-05,
+        "usd_total": 4.38e-05
+      }
+    },
+    {
+      "label": "A / temperature=0.0 / 第2次",
+      "params": {
+        "temperature": 0.0
+      },
+      "text": "1. 一注\n2. 滤时光\n3. 手冲之间\n4. 慢滴\n5. 单向萃取",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 26,
+        "total_tokens": 56,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 30,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 3.6e-05,
+        "usd_total": 4.38e-05
+      }
+    },
+    {
+      "label": "A / temperature=1.5 / 第1次",
+      "params": {
+        "temperature": 1.5
+      },
+      "text": "1. 滴漏时光\n2. 一注一味\n3. 慢滤咖啡馆\n4. 手冲之间\n5. 滤杯日记",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 26,
+        "total_tokens": 60,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 34,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 4.08e-05,
+        "usd_total": 4.86e-05
+      }
+    },
+    {
+      "label": "A / temperature=1.5 / 第2次",
+      "params": {
+        "temperature": 1.5
+      },
+      "text": "单向萃取\n滤纸之间\n慢速滴滤\n一支手冲\n留白咖啡",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 26,
+        "total_tokens": 45,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 19,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 2.28e-05,
+        "usd_total": 3.06e-05
+      }
+    },
+    {
+      "label": "B / deepseek-flash / top_p=0.1",
+      "params": {
+        "model": "deepseek-flash",
+        "top_p": 0.1
+      },
+      "text": "1. 一注\n2. 滤时光\n3. 手冲之间\n4. 慢滴\n5. 独滤",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 26,
+        "total_tokens": 56,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 30,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 3.6e-05,
+        "usd_total": 4.38e-05
+      }
+    },
+    {
+      "label": "B / deepseek-flash / top_p=1.0",
+      "params": {
+        "model": "deepseek-flash",
+        "top_p": 1.0
+      },
+      "text": "1. 滴滤时光\n2. 一线之间\n3. 慢注\n4. 手冲日记\n5. 滤杯与壶",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 26,
+        "total_tokens": 59,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 33,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 7.8e-06,
+        "usd_out": 3.96e-05,
+        "usd_total": 4.74e-05
+      }
+    },
+    {
+      "label": "B / deepseek-v4-pro / top_p=0.1",
+      "params": {
+        "model": "deepseek-v4-pro",
+        "top_p": 0.1
+      },
+      "text": "栖咖\n豆时\n慢滤\n独冲\n手谈",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 26,
+        "total_tokens": 40,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-v4-pro",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 14,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 3.432e-05,
+        "usd_out": 5.544e-05,
+        "usd_total": 8.976e-05
+      }
+    },
+    {
+      "label": "B / deepseek-v4-pro / top_p=1.0",
+      "params": {
+        "model": "deepseek-v4-pro",
+        "top_p": 1.0
+      },
+      "text": "闲时冲感\n单壶手谈\n慢滤光\n孤本豆单\n温流纪",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 26,
+        "total_tokens": 48,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 26
+      },
+      "cost": {
+        "model": "deepseek-v4-pro",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 26,
+        "completion_tokens": 22,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 3.432e-05,
+        "usd_out": 8.712e-05,
+        "usd_total": 0.00012144
+      }
+    },
+    {
+      "label": "C / max_tokens=20",
+      "params": {
+        "max_tokens": 20
+      },
+      "text": "西湖古称钱塘湖，其形成可追溯至秦汉代的海湾潟湖，",
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 13,
+        "total_tokens": 33,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 13
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 13,
+        "completion_tokens": 20,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 3.9e-06,
+        "usd_out": 2.4e-05,
+        "usd_total": 2.79e-05
+      }
+    },
+    {
+      "label": "C / max_tokens=300",
+      "params": {
+        "max_tokens": 300
+      },
+      "text": "西湖位于杭州，古称钱塘湖，其形成与钱塘江泥沙淤积及潟湖演化有关。唐代白居易任杭州刺史时筑堤蓄水灌田，西湖始具水利功能。北宋苏轼疏浚湖泥、筑苏堤，并留下“欲把西湖比西子”名句。南宋定都临安，西湖成为皇家园林与市民游赏胜地，“西湖十景”于此时定型。元代以后湖床屡淤，明清两代多次治理，杨孟瑛、阮元等均有疏浚之功。1922年西湖被辟为公园。2011年，杭州西湖文化景观列入《世界遗产名录》，以湖光山色与人文古迹交融而闻名。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 153,
+        "prompt_tokens": 13,
+        "total_tokens": 166,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 13
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 13,
+        "completion_tokens": 153,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 3.9e-06,
+        "usd_out": 0.0001836,
+        "usd_total": 0.0001875
+      }
+    }
+  ],
+  "comparison": {
+    "temperature_0_identical": true,
+    "temperature_1_5_identical": false
+  },
+  "total_usd": 0.0006846,
+  "at": "2026-12-02T06:17:37.686302+00:00"
+}
