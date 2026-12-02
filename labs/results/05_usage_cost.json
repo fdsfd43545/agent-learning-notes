@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-02T06:18:47.066776+00:00",
+  "peak": true,
+  "runs": [
+    {
+      "label": "A. 长 system prompt，第一次（预期 cache_miss）",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 798,
+        "total_tokens": 828,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 798
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 798,
+        "completion_tokens": 30,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 0.0002394,
+        "usd_out": 3.6e-05,
+        "usd_total": 0.0002754
+      },
+      "text": "中浅烘豆建议90–93°C，深烘豆建议85–88°C，总体控制在85–93°C区间。"
+    },
+    {
+      "label": "B. 完全相同的请求，第二次（预期 cache_hit）",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 798,
+        "total_tokens": 815,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 158
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 640,
+        "cache_miss_tokens": 158,
+        "completion_tokens": 17,
+        "usd_in_hit": 3.84e-06,
+        "usd_in_miss": 4.74e-05,
+        "usd_out": 2.04e-05,
+        "usd_total": 7.164e-05
+      },
+      "text": "浅中烘88-93°C，深烘82-88°C。"
+    },
+    {
+      "label": "C. 同样的问句但没有长 system prompt（对比总量）",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 17,
+        "total_tokens": 42,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 17
+      },
+      "cost": {
+        "model": "deepseek-flash",
+        "peak": true,
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 17,
+        "completion_tokens": 25,
+        "usd_in_hit": 0.0,
+        "usd_in_miss": 5.1e-06,
+        "usd_out": 3e-05,
+        "usd_total": 3.51e-05
+      },
+      "text": "手冲咖啡水温一般建议控制在 **88–93°C**（浅烘偏高温、深烘偏低温）。"
+    }
+  ],
+  "total_usd": 0.00038214
+}
