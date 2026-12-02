@@ -1,0 +1,38 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一个简洁的中文助手，回答控制在两句话内。"
+      },
+      {
+        "role": "user",
+        "content": "用一句话解释什么是 LLM API。"
+      }
+    ]
+  },
+  "response": {
+    "id": "4122a49b-6931-43d0-97d3-4702172e0278",
+    "model": "deepseek-flash",
+    "finish_reason": "stop",
+    "content": "LLM API 是一种接口，让你通过发送文本请求来调用大语言模型并获取生成结果，无需自己部署模型。",
+    "usage": {
+      "completion_tokens": 28,
+      "prompt_tokens": 51,
+      "total_tokens": 79,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 51
+    }
+  }
+}
