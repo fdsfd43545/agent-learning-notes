@@ -1,0 +1,117 @@
+{
+  "question": "杭州明天（2026-12-03）天气怎么样？顺便把温度换成华氏度告诉我。",
+  "tools": [
+    "get_weather",
+    "celsius_to_fahrenheit"
+  ],
+  "trace": [
+    {
+      "turn": 1,
+      "reasoning": "We need need get weather. Date tomorrow but user specifies 2026-12-03. Call weather. Then convert temps. Tool returns interval. Need call get_weather first, then convert each maybe high low. Let's do.",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "arguments": {
+            "location": "杭州",
+            "date": "2026-12-03"
+          },
+          "id": "call_00_mwoiI1KWqVDXToZ1StRR0486"
+        }
+      ],
+      "results": [
+        "杭州 2026-12-03：多云，7~13°C，东北风 2 级"
+      ]
+    },
+    {
+      "turn": 2,
+      "reasoning": "Need convert 7 and 13. Parallel.",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "celsius_to_fahrenheit",
+          "arguments": {
+            "celsius": 7
+          },
+          "id": "call_00_VNETiotf6fuyvAfIaddB1080"
+        },
+        {
+          "name": "celsius_to_fahrenheit",
+          "arguments": {
+            "celsius": 13
+          },
+          "id": "call_01_su5Nm78xdyegYnMXoasw3733"
+        }
+      ],
+      "results": [
+        "7.0°C = 44.6°F",
+        "13.0°C = 55.4°F"
+      ]
+    },
+    {
+      "turn": 3,
+      "reasoning": "",
+      "content": "杭州 **2026-12-03** 天气：**多云**，东北风 **2 级**。\n\n温度：**7～13°C**，约合 **44.6～55.4°F**。",
+      "tool_calls": []
+    }
+  ],
+  "called": [
+    "get_weather",
+    "celsius_to_fahrenheit",
+    "celsius_to_fahrenheit"
+  ],
+  "final_answer": "杭州 **2026-12-03** 天气：**多云**，东北风 **2 级**。\n\n温度：**7～13°C**，约合 **44.6～55.4°F**。",
+  "usages": [
+    {
+      "completion_tokens": 108,
+      "prompt_tokens": 423,
+      "total_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 423
+    },
+    {
+      "completion_tokens": 84,
+      "prompt_tokens": 566,
+      "total_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 10,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 182
+    },
+    {
+      "completion_tokens": 49,
+      "prompt_tokens": 694,
+      "total_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 182
+    }
+  ]
+}
