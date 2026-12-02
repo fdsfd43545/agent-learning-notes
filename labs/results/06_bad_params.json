@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "label": "1. temperature=3.0（超出 0~2）",
+      "kind": "APIStatusError",
+      "params": {
+        "temperature": 3.0
+      },
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"Invalid temperature value, the valid range of temperature is [0, 2] (request_id: e48e1b53-bfd1-4177-969e-6ffe5a13bc88)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+    },
+    {
+      "label": "2. max_tokens=-1",
+      "kind": "APIStatusError",
+      "params": {
+        "max_tokens": -1
+      },
+      "status": 422,
+      "body": "{\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: max_tokens: invalid value: integer `-1`, expected u32 at line 1 column 89 (request_id: 9da0aa3a-9bc7-4966-878c-2df1d5c8bdc6)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+    },
+    {
+      "label": "3. 模型名写错",
+      "kind": "APIStatusError",
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed deepseek-xxx-not-exist. (request_id: 2e735919-2bbd-466a-bcdd-923bf7f4ad26)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+    },
+    {
+      "label": "4a. 未知顶层字段（走 SDK 形参）",
+      "kind": "TypeError",
+      "params": {
+        "foo": "bar"
+      },
+      "message": "Completions.create() got an unexpected keyword argument 'foo'"
+    },
+    {
+      "label": "4b. 未知字段（用 extra_body 绕过 SDK，打到服务端）",
+      "kind": "success",
+      "params": {
+        "extra_body": {
+          "foo": "bar"
+        }
+      }
+    },
+    {
+      "label": "5. messages 里塞个不存在的 role",
+      "kind": "APIStatusError",
+      "params": {},
+      "status": 422,
+      "body": "{\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[0].role: unknown variant `wizard`, expected one of `system`, `developer`, `user`, `assistant`, `tool`, `latest_reminder` at line 1 column 29 (request_id: 6363216e-b0b7-4d73-b220-63b42808220f)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+    }
+  ]
+}
